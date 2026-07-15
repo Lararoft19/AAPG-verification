@@ -1,0 +1,43 @@
+============================================================
+Coverage Report : out_compressed_stack_00000.log
+============================================================
+
+Total Instructions : 94457
+Unique Instructions: 34
+
+Instruction Frequency
+------------------------------------------------------------
+add                 1
+addi                182
+addiw               36
+andi                1
+auipc               43
+bgeu                1
+bgez                1
+bne                 840
+c.add               1683
+c.addi              911
+c.addi16sp          99
+c.addi4spn          28
+c.ldsp              345
+c.li                144
+c.lui               37
+c.nop               1
+c.sdsp              315
+c.slli              37
+csrr                2
+csrs                1
+csrw                3
+fence.i             1
+fmv.d.x             32
+j                   1
+jal                 35
+jr                  1
+ld                  35841
+li                  35
+lui                 1
+mv                  1
+ret                 35
+sh                  53760
+slli                1
+sw                  2

@@ -1,0 +1,51 @@
+============================================================
+Coverage Report : out_oad_store_00000.log
+============================================================
+
+Total Instructions : 135024
+Unique Instructions: 42
+
+Instruction Frequency
+------------------------------------------------------------
+add                 1
+addi                280
+addiw               74
+andi                1
+auipc               81
+bgeu                1
+bgez                1
+bne                 1200
+c.add               2426
+c.addi              1300
+c.addi16sp          100
+c.ldsp              482
+c.li                204
+c.lui               75
+c.nop               1
+c.sdsp              453
+c.slli              52
+c.swsp              1
+csrr                2
+csrs                1
+csrw                3
+fence.i             1
+fmv.d.x             32
+j                   1
+jal                 50
+jr                  1
+lb                  3
+lbu                 5
+ld                  51210
+lh                  11
+lhu                 7
+li                  50
+lui                 1
+lw                  5
+lwu                 25
+mv                  1
+ret                 50
+sb                  5
+sd                  11
+sh                  76809
+slli                1
+sw                  6

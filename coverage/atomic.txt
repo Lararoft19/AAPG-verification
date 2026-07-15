@@ -1,0 +1,59 @@
+============================================================
+Coverage Report : out_tomic_00000.log
+============================================================
+
+Total Instructions : 91762
+Unique Instructions: 50
+
+Instruction Frequency
+------------------------------------------------------------
+add                 1
+addi                177
+addiw               35
+amoadd.d            6
+amoadd.w            6
+amoand.d            2
+amoand.w            2
+amomax.d            1
+amomax.w            6
+amomaxu.d           3
+amomaxu.w           4
+amomin.d            3
+amomin.w            3
+amominu.d           3
+amominu.w           4
+amoor.d             3
+amoor.w             3
+amoswap.d           2
+amoxor.d            3
+amoxor.w            3
+andi                1
+auipc               42
+bgeu                1
+bgez                1
+bne                 816
+c.add               1635
+c.addi              884
+c.addi16sp          68
+c.ldsp              336
+c.li                140
+c.lui               36
+c.nop               1
+c.sdsp              306
+c.slli              36
+csrr                2
+csrs                1
+csrw                3
+fence.i             1
+fmv.d.x             32
+j                   1
+jal                 34
+jr                  1
+ld                  34817
+li                  34
+lui                 1
+mv                  1
+ret                 34
+sh                  52224
+slli                1
+sw                  2

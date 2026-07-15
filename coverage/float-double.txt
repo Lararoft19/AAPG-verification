@@ -1,0 +1,72 @@
+============================================================
+Coverage Report : out_float_double_00000.log
+============================================================
+
+Total Instructions : 102011
+Unique Instructions: 63
+
+Instruction Frequency
+------------------------------------------------------------
+add                 1
+addi                193
+addiw               67
+andi                1
+auipc               46
+beqz                28
+bgeu                1
+bgez                1
+bne                 916
+c.add               1780
+c.addi              990
+c.addi16sp          130
+c.andi              28
+c.ldsp              1231
+c.li                180
+c.lui               68
+c.nop               1
+c.sdsp              1201
+c.slli              39
+csrr                58
+csrs                29
+csrw                31
+csrwi               2
+fcvt.d.l            6
+fcvt.d.lu           5
+fcvt.d.s            1
+fcvt.d.w            2
+fcvt.l.d            4
+fcvt.lu.d           5
+fcvt.s.d            2
+fcvt.w.d            3
+fcvt.wu.d           1
+fdiv.d              1
+fence.i             1
+feq.d               3
+fld                 5
+fle.d               1
+fmadd.d             3
+fmax.d              1
+fmin.d              1
+fmsub.d             2
+fmul.d              1
+fmv.d.x             34
+fmv.x.d             3
+fnmsub.d            1
+fsgnj.d             1
+fsgnjn.d            1
+fsgnjx.d            1
+fsqrt.d             3
+fsub.d              2
+j                   1
+jal                 37
+jr                  1
+ld                  37889
+lhu                 28
+li                  37
+lui                 1
+mret                28
+mv                  1
+ret                 37
+sh                  56832
+slli                1
+sw                  2

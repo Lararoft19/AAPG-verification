@@ -1,0 +1,43 @@
+============================================================
+Coverage Report : out_fence_00000.log
+============================================================
+
+Total Instructions : 89068
+Unique Instructions: 34
+
+Instruction Frequency
+------------------------------------------------------------
+add                 1
+addi                172
+addiw               34
+andi                1
+auipc               41
+bgeu                1
+bgez                1
+bne                 792
+c.add               1587
+c.addi              858
+c.addi16sp          66
+c.ldsp              327
+c.li                136
+c.lui               35
+c.nop               1
+c.sdsp              297
+c.slli              35
+csrr                2
+csrs                1
+csrw                3
+fence               34
+fence.i             24
+fmv.d.x             32
+j                   1
+jal                 33
+jr                  1
+ld                  33793
+li                  33
+lui                 1
+mv                  1
+ret                 33
+sh                  50688
+slli                1
+sw                  2

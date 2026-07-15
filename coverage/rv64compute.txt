@@ -1,0 +1,56 @@
+============================================================
+Coverage Report : out_rv64_compute_00000.log
+============================================================
+
+Total Instructions : 102545
+Unique Instructions: 47
+
+Instruction Frequency
+------------------------------------------------------------
+add                 1
+addi                197
+addiw               44
+addw                1
+andi                1
+auipc               46
+bgeu                1
+bgez                1
+bne                 912
+c.add               1827
+c.addi              988
+c.addi16sp          76
+c.addw              3
+c.ldsp              372
+c.li                156
+c.lui               40
+c.nop               1
+c.sdsp              342
+c.slli              41
+c.srai              2
+c.srli              2
+c.subw              1
+csrr                2
+csrs                1
+csrw                3
+fence.i             1
+fmv.d.x             32
+j                   1
+jal                 38
+jr                  1
+ld                  38913
+li                  38
+lui                 1
+mv                  1
+ret                 38
+sh                  58368
+slli                3
+slliw               2
+sllw                7
+srai                5
+sraiw               7
+sraw                7
+srli                3
+srliw               5
+srlw                7
+subw                4
+sw                  2
